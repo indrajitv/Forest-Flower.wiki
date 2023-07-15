@@ -9,7 +9,9 @@ View/Browse photos in list or grid layout.
 ![Simulator Screen Recording - iPhone 14 Pro - 2023-07-15 at 09 18 50](https://github.com/indrajitv/Forest-Flower/assets/11582829/d8872cbf-10c5-4ce8-8b36-9122e386f0e1)
 
 <br>
+<br>
 You can view details of the photo uploader, Mark photo as liked so you can bookmark it locally.
+<br>
 <br>
 ![Simulator Screen Recording - iPhone 14 Pro - 2023-07-15 at 09 22 15](https://github.com/indrajitv/Forest-Flower/assets/11582829/b3cc3292-e17b-48bc-9f38-f776784340ed)
 
