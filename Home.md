@@ -1,6 +1,7 @@
 Welcome to the Forest-Flower wiki!
 
 This application is written in **SwiftUI & Swift**.<br>
+It follows MVVM design pattern and has few unit test cases.<br>
 It has features to view, search, download and more other features.
 <br>
 <br>
